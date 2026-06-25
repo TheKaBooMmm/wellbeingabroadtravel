@@ -163,14 +163,11 @@
 
     <!-- HERO -->
     <section class="relative overflow-hidden bg-gray-50">
-      <div class="absolute inset-0 mesh"></div>
-      <div class="absolute -top-24 -right-24 w-96 h-96 bg-teal-200/40 rounded-full blur-3xl animate-floaty"></div>
-      <div class="absolute -bottom-32 -left-20 w-96 h-96 bg-brand-red/10 rounded-full blur-3xl animate-floaty" style="animation-delay:-3s"></div>
+      <img src="assets/hero-home.jpg" alt="Wellbeing Abroad Travel host welcoming an international patient with a VIP airport transfer in Türkiye" class="absolute inset-0 w-full h-full object-cover z-0 object-center" onerror="this.style.display='none'" />
+      <div class="absolute inset-0 bg-gradient-to-r from-gray-50 via-gray-50/90 to-transparent z-10"></div>
 
-      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-24">
-        <div class="grid lg:grid-cols-2 gap-12 lg:gap-10 items-center">
-
-          <div data-reveal>
+      <div class="relative z-20 max-w-7xl mx-auto">
+        <div class="relative z-20 w-full max-w-2xl px-4 py-20 sm:py-32 lg:px-8" data-reveal>
             <!-- Credibility badge (partner-focused, honest for a new agency) -->
             <span class="inline-flex items-start gap-2 max-w-xl bg-white border border-teal-100 text-teal-700 text-xs sm:text-sm font-semibold px-4 py-2 rounded-2xl shadow-sm">
               <i class="fa-solid fa-shield-heart text-teal-500 mt-0.5 shrink-0"></i>
@@ -200,33 +197,12 @@
               <span class="inline-flex items-center gap-2"><i class="fa-solid fa-hotel text-teal-500"></i><span data-i18n="hero_trust_2"></span></span>
               <span class="inline-flex items-center gap-2"><i class="fa-solid fa-headset text-teal-500"></i><span data-i18n="hero_trust_3"></span></span>
             </div>
-          </div>
 
-          <div class="relative" data-reveal>
-            <div class="relative rounded-3xl overflow-hidden shadow-card bg-gradient-to-br from-teal-500 via-teal-600 to-teal-800 aspect-[4/5] sm:aspect-[5/4] lg:aspect-[4/5]">
-              <img src="assets/hero-home.jpg" alt="Wellbeing Abroad Travel host welcoming an international patient with a VIP airport transfer in Türkiye" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'" />
-              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/45 via-transparent to-transparent"></div>
-              <p class="absolute bottom-5 left-5 right-5 text-sm font-medium uppercase tracking-widest text-white/90" data-i18n="hero_image_caption"></p>
-            </div>
-
-            <div class="absolute -bottom-5 -left-3 sm:-left-6 bg-white rounded-2xl shadow-card px-5 py-4 flex items-center gap-3">
-              <div class="w-11 h-11 rounded-xl bg-teal-50 flex items-center justify-center text-teal-600"><i class="fa-solid fa-clock"></i></div>
-              <div>
-                <p class="text-xl font-extrabold text-slate-900 leading-none">15 min</p>
-                <p class="text-xs text-slate-500 mt-1" data-i18n="hero_stat_response"></p>
-              </div>
-            </div>
-
-            <div class="absolute -top-4 -right-2 sm:-right-5 bg-white rounded-2xl shadow-card px-4 py-3">
-              <div class="flex items-center gap-1 text-amber-400 text-sm">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-              </div>
-              <p class="text-xs text-slate-500 mt-1"><span class="font-bold text-slate-800">4.9</span> · <span data-i18n="hero_stat_reviews"></span></p>
-            </div>
-          </div>
+            <p class="mt-6 text-sm font-medium uppercase tracking-widest text-slate-400" data-i18n="hero_image_caption"></p>
         </div>
 
-        <div class="mt-20 lg:mt-24 grid grid-cols-2 lg:grid-cols-4 gap-4" data-reveal>
+        <div class="relative z-20 px-4 sm:px-6 pb-16 lg:pb-24">
+        <div class="mt-8 lg:mt-0 grid grid-cols-2 lg:grid-cols-4 gap-4" data-reveal>
           <div class="bg-white rounded-2xl border border-slate-100 p-5 text-center shadow-sm">
             <p class="text-3xl font-extrabold text-teal-600">50+</p>
             <p class="text-sm text-slate-500 mt-1" data-i18n="stat_countries"></p>
@@ -243,6 +219,7 @@
             <p class="text-3xl font-extrabold text-teal-600">98%</p>
             <p class="text-sm text-slate-500 mt-1" data-i18n="stat_satisfaction"></p>
           </div>
+        </div>
         </div>
       </div>
     </section>
