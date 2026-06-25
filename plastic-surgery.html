@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title data-i18n="ps_meta_title">Aesthetic & Plastic Surgery in Türkiye | Wellbeing Abroad Travel</title>
+  <meta name="description" data-i18n="ps_meta_description" content="Natural-looking aesthetic and plastic surgery in Türkiye with board-certified surgeons — Mummy Makeover, Rhinoplasty, Breast Surgery and Body Contouring." />
+  <meta name="theme-color" content="#0d9488" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { brand: { red: "#EF4136", redDark: "#D62F25" } },
+        fontFamily: { sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"] },
+        boxShadow: { soft: "0 10px 40px -12px rgba(13,148,136,0.25)", card: "0 18px 50px -20px rgba(15,23,42,0.20)" },
+      } },
+    };
+  </script>
+  <style>
+    html { -webkit-tap-highlight-color: transparent; }
+    body { font-feature-settings: "cv11", "ss01"; }
+    [data-reveal] { opacity: 0; transform: translateY(28px); transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1); }
+    [data-reveal].is-visible { opacity: 1; transform: none; }
+    .mesh { background: radial-gradient(60% 60% at 15% 20%, rgba(45,212,191,.30) 0%, transparent 60%), radial-gradient(50% 50% at 85% 10%, rgba(239,65,54,.16) 0%, transparent 55%), radial-gradient(55% 55% at 80% 80%, rgba(13,148,136,.22) 0%, transparent 60%); }
+  </style>
+</head>
+
+<body class="font-sans text-slate-800 bg-white antialiased selection:bg-teal-200/60"
+      data-page-title="ps_meta_title" data-page-desc="ps_meta_description">
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="bg-gradient-to-r from-teal-700 via-teal-600 to-teal-700 text-white text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-center gap-2 text-center">
+      <span class="hidden sm:inline-flex w-5 h-3.5 rounded-[2px] bg-brand-red items-center justify-center text-[8px]"><i class="fa-regular fa-moon text-white/90"></i></span>
+      <span data-i18n="topbar"></span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <header id="navbar" class="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-slate-100 transition-shadow">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+        <a href="index.html" class="flex items-center gap-2 shrink-0" aria-label="Wellbeing Abroad Travel — home">
+          <img src="assets/logo.png" alt="Wellbeing Abroad Travel" class="h-10 lg:h-12 w-auto" onerror="this.style.display='none'; document.getElementById('text-logo').classList.remove('hidden');" />
+          <span id="text-logo" class="hidden leading-none">
+            <span class="block text-lg lg:text-xl font-extrabold text-teal-700">Wellbeing</span>
+            <span class="block text-[10px] lg:text-xs font-semibold tracking-[0.25em] uppercase text-slate-500">Abroad Travel</span>
+          </span>
+        </a>
+
+        <ul class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600">
+          <li class="relative group">
+            <button class="inline-flex items-center gap-1.5 text-teal-600 transition" aria-haspopup="true">
+              <span data-i18n="nav_treatments"></span>
+              <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
+            </button>
+            <div class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-72 hidden group-hover:block">
+              <div class="bg-white rounded-2xl shadow-card border border-slate-100 p-2">
+                <a href="weight-loss.html" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-teal-50 transition"><span class="w-9 h-9 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center"><i class="fa-solid fa-weight-scale"></i></span><span class="font-medium text-slate-700" data-i18n="t1_title"></span></a>
+                <a href="plastic-surgery.html" class="flex items-center gap-3 px-3 py-2.5 rounded-xl bg-teal-50 transition"><span class="w-9 h-9 rounded-lg bg-teal-600 text-white flex items-center justify-center"><i class="fa-solid fa-wand-magic-sparkles"></i></span><span class="font-medium text-slate-800" data-i18n="t2_title"></span></a>
+                <a href="dental.html" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-teal-50 transition"><span class="w-9 h-9 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center"><i class="fa-solid fa-tooth"></i></span><span class="font-medium text-slate-700" data-i18n="t3_title"></span></a>
+                <a href="hair-transplant.html" class="flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-teal-50 transition"><span class="w-9 h-9 rounded-lg bg-teal-50 text-teal-600 flex items-center justify-center"><i class="fa-solid fa-user-tie"></i></span><span class="font-medium text-slate-700" data-i18n="t4_title"></span></a>
+              </div>
+            </div>
+          </li>
+          <li><a href="index.html#journey" class="hover:text-teal-600 transition" data-i18n="nav_journey"></a></li>
+          <li><a href="index.html#results" class="hover:text-teal-600 transition" data-i18n="nav_results"></a></li>
+          <li><a href="index.html#contact" class="hover:text-teal-600 transition" data-i18n="nav_contact"></a></li>
+        </ul>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <div class="relative">
+            <i class="fa-solid fa-globe absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xs pointer-events-none"></i>
+            <select id="lang-switcher" aria-label="Select language" class="appearance-none cursor-pointer pl-8 pr-7 py-2 rounded-lg border border-slate-200 bg-white text-sm font-medium text-slate-700 hover:border-teal-400 focus:outline-none focus:ring-2 focus:ring-teal-500/40">
+              <option value="en">EN</option><option value="tr">TR</option><option value="de">DE</option>
+            </select>
+            <i class="fa-solid fa-chevron-down absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 text-[10px] pointer-events-none"></i>
+          </div>
+          <a href="index.html#contact" class="hidden sm:inline-flex items-center gap-2 bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-soft transition active:scale-[.98]"><i class="fa-solid fa-stethoscope text-xs"></i><span data-i18n="nav_cta"></span></a>
+          <button id="menu-btn" class="lg:hidden p-2 text-slate-700" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars text-xl"></i></button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-4">
+        <ul class="flex flex-col gap-1 text-slate-700 font-medium">
+          <li class="px-3 pt-2 pb-1 text-xs font-semibold uppercase tracking-wider text-slate-400" data-i18n="nav_treatments"></li>
+          <li><a href="weight-loss.html" class="mobile-link block px-3 py-2.5 rounded-lg hover:bg-teal-50" data-i18n="t1_title"></a></li>
+          <li><a href="plastic-surgery.html" class="mobile-link block px-3 py-2.5 rounded-lg bg-teal-50 text-teal-700" data-i18n="t2_title"></a></li>
+          <li><a href="dental.html" class="mobile-link block px-3 py-2.5 rounded-lg hover:bg-teal-50" data-i18n="t3_title"></a></li>
+          <li><a href="hair-transplant.html" class="mobile-link block px-3 py-2.5 rounded-lg hover:bg-teal-50" data-i18n="t4_title"></a></li>
+          <li class="mt-1 border-t border-slate-100 pt-1"><a href="index.html#journey" class="mobile-link block px-3 py-2.5 rounded-lg hover:bg-teal-50" data-i18n="nav_journey"></a></li>
+          <li><a href="index.html#results" class="mobile-link block px-3 py-2.5 rounded-lg hover:bg-teal-50" data-i18n="nav_results"></a></li>
+          <li><a href="index.html#contact" class="mobile-link block px-3 py-2.5 rounded-lg hover:bg-teal-50" data-i18n="nav_contact"></a></li>
+          <li class="pt-2"><a href="index.html#contact" class="mobile-link inline-flex w-full justify-center items-center gap-2 bg-teal-600 text-white font-semibold px-5 py-3 rounded-lg" data-i18n="nav_cta"></a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="relative overflow-hidden bg-gray-50">
+      <div class="absolute inset-0 mesh"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 py-16 lg:py-20">
+        <nav class="flex items-center gap-2 text-sm text-slate-500" aria-label="Breadcrumb" data-reveal>
+          <a href="index.html" class="hover:text-teal-600" data-i18n="sub_home"></a>
+          <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          <span class="text-teal-700 font-medium" data-i18n="ps_eyebrow"></span>
+        </nav>
+
+        <div class="mt-6 grid lg:grid-cols-2 gap-10 items-center">
+          <div data-reveal>
+            <span class="inline-flex items-center gap-2 bg-white border border-teal-100 text-teal-700 text-xs font-semibold px-3 py-1.5 rounded-full shadow-sm"><i class="fa-solid fa-wand-magic-sparkles"></i><span data-i18n="ps_eyebrow"></span></span>
+            <h1 class="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight tracking-tight text-slate-900" data-i18n="ps_hero_title"></h1>
+            <p class="mt-5 text-base sm:text-lg text-slate-600 max-w-xl leading-relaxed" data-i18n="ps_hero_intro"></p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-3">
+              <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redDark text-white font-semibold px-6 py-3.5 rounded-xl shadow-lg shadow-brand-red/30 transition active:scale-[.98]"><i class="fa-solid fa-phone-volume"></i><span data-i18n="hero_cta_primary"></span></a>
+              <a href="https://wa.me/905555555555" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-green-50 text-slate-800 border border-slate-200 font-semibold px-6 py-3.5 rounded-xl transition active:scale-[.98]"><i class="fa-brands fa-whatsapp text-green-500 text-lg"></i><span data-i18n="hero_cta_secondary"></span></a>
+            </div>
+          </div>
+          <div class="relative" data-reveal>
+            <div class="relative rounded-3xl overflow-hidden shadow-card bg-gradient-to-br from-teal-500 via-teal-600 to-teal-800 aspect-[5/4]">
+              <img src="assets/hero-plastic.jpg" alt="Aesthetic and plastic surgery in Türkiye with board-certified surgeons for natural-looking results" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'" />
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-900/35 via-transparent to-transparent"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCEDURES (4 cards) -->
+    <section class="py-20 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center" data-reveal>
+          <span class="text-teal-600 font-semibold text-sm uppercase tracking-widest" data-i18n="ps_eyebrow"></span>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-slate-900" data-i18n="ps_sub_title"></h2>
+          <p class="mt-4 text-slate-600" data-i18n="ps_sub_subtitle"></p>
+        </div>
+
+        <div class="mt-14 space-y-8 lg:space-y-10">
+          <!-- Procedure 01 — Mummy Makeover -->
+          <article data-reveal class="grid lg:grid-cols-2 overflow-hidden rounded-3xl bg-white border border-slate-100 shadow-card">
+            <div class="relative min-h-[260px] lg:min-h-[440px] overflow-hidden">
+              <div class="absolute inset-0 bg-gradient-to-br from-teal-500 via-teal-600 to-teal-800"></div>
+              <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 0);background-size:22px 22px;"></div>
+              <i class="fa-solid fa-heart absolute inset-0 m-auto h-min w-min text-white/25 text-7xl"></i>
+              <img src="assets/proc-mummy.jpg" alt="Mummy makeover plastic surgery in Türkiye — combined tummy tuck, breast lift and liposuction" loading="lazy" class="relative w-full h-full object-cover" onerror="this.style.display='none'" />
+              <span class="absolute top-4 left-4 z-10 inline-flex items-center gap-1.5 bg-white/90 backdrop-blur text-teal-700 text-xs font-bold px-3 py-1.5 rounded-full shadow"><i class="fa-solid fa-hashtag text-[10px]"></i>01</span>
+            </div>
+            <div class="p-7 sm:p-9 lg:p-11 flex flex-col">
+              <span class="text-teal-600 font-semibold text-xs uppercase tracking-widest"><span data-i18n="procedure_label"></span> 01</span>
+              <h3 class="mt-2 text-2xl font-extrabold text-slate-900" data-i18n="ps_card1_title"></h3>
+              <p class="mt-3 text-slate-600 leading-relaxed" data-i18n="ps_card1_desc"></p>
+              <div class="mt-6">
+                <h4 class="flex items-center gap-2 text-sm font-bold text-slate-900"><i class="fa-solid fa-notes-medical text-teal-600"></i><span data-i18n="fact_section_title"></span></h4>
+                <dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-regular fa-clock"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_op_time"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card1_op"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-bed-pulse"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hospital_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card1_hospital"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-hotel"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hotel_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card1_hotel"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-briefcase"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_back_to_work"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card1_work"></dd></div></div>
+                  <div class="sm:col-span-2 flex items-center gap-3 rounded-xl bg-slate-900 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm"><i class="fa-solid fa-syringe"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-teal-300" data-i18n="fact_anesthesia"></dt><dd class="text-sm font-bold text-white" data-i18n="anesthesia_general"></dd></div></div>
+                </dl>
+              </div>
+              <a href="index.html#contact" class="mt-7 inline-flex items-center gap-2 self-start bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-soft transition active:scale-[.98]"><span data-i18n="nav_cta"></span><i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+          </article>
+
+          <!-- Procedure 02 — Rhinoplasty -->
+          <article data-reveal class="grid lg:grid-cols-2 overflow-hidden rounded-3xl bg-white border border-slate-100 shadow-card">
+            <div class="relative min-h-[260px] lg:min-h-[440px] overflow-hidden lg:order-2">
+              <div class="absolute inset-0 bg-gradient-to-br from-teal-500 via-teal-600 to-teal-800"></div>
+              <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 0);background-size:22px 22px;"></div>
+              <i class="fa-solid fa-wind absolute inset-0 m-auto h-min w-min text-white/25 text-7xl"></i>
+              <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80" alt="Rhinoplasty (nose job) in Türkiye — aesthetic and functional nose reshaping" loading="lazy" class="relative w-full h-full object-cover" onerror="this.style.display='none'" />
+              <span class="absolute top-4 left-4 z-10 inline-flex items-center gap-1.5 bg-white/90 backdrop-blur text-teal-700 text-xs font-bold px-3 py-1.5 rounded-full shadow"><i class="fa-solid fa-hashtag text-[10px]"></i>02</span>
+              <span class="absolute bottom-4 left-4 z-10 inline-flex items-center gap-1.5 bg-slate-900/40 backdrop-blur text-white/90 text-[11px] font-medium px-2.5 py-1 rounded-md"><i class="fa-regular fa-image text-[10px]"></i><span data-i18n="showcase_img_placeholder"></span></span>
+            </div>
+            <div class="p-7 sm:p-9 lg:p-11 flex flex-col lg:order-1">
+              <span class="text-teal-600 font-semibold text-xs uppercase tracking-widest"><span data-i18n="procedure_label"></span> 02</span>
+              <h3 class="mt-2 text-2xl font-extrabold text-slate-900" data-i18n="ps_card2_title"></h3>
+              <p class="mt-3 text-slate-600 leading-relaxed" data-i18n="ps_card2_desc"></p>
+              <div class="mt-6">
+                <h4 class="flex items-center gap-2 text-sm font-bold text-slate-900"><i class="fa-solid fa-notes-medical text-teal-600"></i><span data-i18n="fact_section_title"></span></h4>
+                <dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-regular fa-clock"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_op_time"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card2_op"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-bed-pulse"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hospital_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card2_hospital"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-hotel"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hotel_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card2_hotel"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-briefcase"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_back_to_work"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card2_work"></dd></div></div>
+                  <div class="sm:col-span-2 flex items-center gap-3 rounded-xl bg-slate-900 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm"><i class="fa-solid fa-syringe"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-teal-300" data-i18n="fact_anesthesia"></dt><dd class="text-sm font-bold text-white" data-i18n="anesthesia_general"></dd></div></div>
+                </dl>
+              </div>
+              <a href="index.html#contact" class="mt-7 inline-flex items-center gap-2 self-start bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-soft transition active:scale-[.98]"><span data-i18n="nav_cta"></span><i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+          </article>
+
+          <!-- Procedure 03 — Breast Surgeries -->
+          <article data-reveal class="grid lg:grid-cols-2 overflow-hidden rounded-3xl bg-white border border-slate-100 shadow-card">
+            <div class="relative min-h-[260px] lg:min-h-[440px] overflow-hidden">
+              <div class="absolute inset-0 bg-gradient-to-br from-teal-500 via-teal-600 to-teal-800"></div>
+              <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 0);background-size:22px 22px;"></div>
+              <i class="fa-solid fa-ribbon absolute inset-0 m-auto h-min w-min text-white/25 text-7xl"></i>
+              <img src="assets/proc-breast.jpg" alt="Breast surgery in Türkiye — augmentation, lift and reduction by board-certified plastic surgeons" loading="lazy" class="relative w-full h-full object-cover" onerror="this.style.display='none'" />
+              <span class="absolute top-4 left-4 z-10 inline-flex items-center gap-1.5 bg-white/90 backdrop-blur text-teal-700 text-xs font-bold px-3 py-1.5 rounded-full shadow"><i class="fa-solid fa-hashtag text-[10px]"></i>03</span>
+            </div>
+            <div class="p-7 sm:p-9 lg:p-11 flex flex-col">
+              <span class="text-teal-600 font-semibold text-xs uppercase tracking-widest"><span data-i18n="procedure_label"></span> 03</span>
+              <h3 class="mt-2 text-2xl font-extrabold text-slate-900" data-i18n="ps_card3_title"></h3>
+              <p class="mt-3 text-slate-600 leading-relaxed" data-i18n="ps_card3_desc"></p>
+              <div class="mt-6">
+                <h4 class="flex items-center gap-2 text-sm font-bold text-slate-900"><i class="fa-solid fa-notes-medical text-teal-600"></i><span data-i18n="fact_section_title"></span></h4>
+                <dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-regular fa-clock"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_op_time"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card3_op"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-bed-pulse"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hospital_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card3_hospital"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-hotel"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hotel_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card3_hotel"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-briefcase"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_back_to_work"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card3_work"></dd></div></div>
+                  <div class="sm:col-span-2 flex items-center gap-3 rounded-xl bg-slate-900 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm"><i class="fa-solid fa-syringe"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-teal-300" data-i18n="fact_anesthesia"></dt><dd class="text-sm font-bold text-white" data-i18n="anesthesia_general"></dd></div></div>
+                </dl>
+              </div>
+              <a href="index.html#contact" class="mt-7 inline-flex items-center gap-2 self-start bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-soft transition active:scale-[.98]"><span data-i18n="nav_cta"></span><i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+          </article>
+
+          <!-- Procedure 04 — Body Contouring -->
+          <article data-reveal class="grid lg:grid-cols-2 overflow-hidden rounded-3xl bg-white border border-slate-100 shadow-card">
+            <div class="relative min-h-[260px] lg:min-h-[440px] overflow-hidden lg:order-2">
+              <div class="absolute inset-0 bg-gradient-to-br from-teal-500 via-teal-600 to-teal-800"></div>
+              <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 0);background-size:22px 22px;"></div>
+              <i class="fa-solid fa-person absolute inset-0 m-auto h-min w-min text-white/25 text-7xl"></i>
+              <img src="assets/proc-body.jpg" alt="Body contouring in Türkiye — liposuction and tummy tuck for a sculpted silhouette" loading="lazy" class="relative w-full h-full object-cover" onerror="this.style.display='none'" />
+              <span class="absolute top-4 left-4 z-10 inline-flex items-center gap-1.5 bg-white/90 backdrop-blur text-teal-700 text-xs font-bold px-3 py-1.5 rounded-full shadow"><i class="fa-solid fa-hashtag text-[10px]"></i>04</span>
+            </div>
+            <div class="p-7 sm:p-9 lg:p-11 flex flex-col lg:order-1">
+              <span class="text-teal-600 font-semibold text-xs uppercase tracking-widest"><span data-i18n="procedure_label"></span> 04</span>
+              <h3 class="mt-2 text-2xl font-extrabold text-slate-900" data-i18n="ps_card4_title"></h3>
+              <p class="mt-3 text-slate-600 leading-relaxed" data-i18n="ps_card4_desc"></p>
+              <div class="mt-6">
+                <h4 class="flex items-center gap-2 text-sm font-bold text-slate-900"><i class="fa-solid fa-notes-medical text-teal-600"></i><span data-i18n="fact_section_title"></span></h4>
+                <dl class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-regular fa-clock"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_op_time"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card4_op"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-bed-pulse"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hospital_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card4_hospital"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-hotel"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_hotel_stay"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card4_hotel"></dd></div></div>
+                  <div class="flex items-center gap-3 rounded-xl bg-teal-50/70 border border-teal-100/80 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-teal-600 text-white flex items-center justify-center text-sm"><i class="fa-solid fa-briefcase"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-slate-500" data-i18n="fact_back_to_work"></dt><dd class="text-sm font-bold text-slate-900" data-i18n="ps_card4_work"></dd></div></div>
+                  <div class="sm:col-span-2 flex items-center gap-3 rounded-xl bg-slate-900 px-3.5 py-2.5"><span class="w-9 h-9 shrink-0 rounded-lg bg-brand-red text-white flex items-center justify-center text-sm"><i class="fa-solid fa-syringe"></i></span><div class="min-w-0"><dt class="text-[11px] font-medium uppercase tracking-wide text-teal-300" data-i18n="fact_anesthesia"></dt><dd class="text-sm font-bold text-white" data-i18n="anesthesia_general"></dd></div></div>
+                </dl>
+              </div>
+              <a href="index.html#contact" class="mt-7 inline-flex items-center gap-2 self-start bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-soft transition active:scale-[.98]"><span data-i18n="nav_cta"></span><i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INCLUDED IN EVERY PACKAGE -->
+    <section class="py-16 lg:py-20 bg-gradient-to-b from-teal-700 to-teal-800 text-white relative overflow-hidden">
+      <div class="absolute inset-0 opacity-10" style="background-image:radial-gradient(circle at 1px 1px,#fff 1px,transparent 0);background-size:26px 26px;"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="max-w-2xl mx-auto text-center" data-reveal>
+          <h2 class="text-2xl sm:text-3xl font-extrabold" data-i18n="sub_included_title"></h2>
+          <p class="mt-3 text-teal-100/90" data-i18n="sub_included_subtitle"></p>
+        </div>
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6" data-reveal>
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10"><i class="fa-solid fa-certificate text-2xl"></i><h3 class="mt-3 font-bold" data-i18n="why1_title"></h3></div>
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10"><i class="fa-solid fa-hotel text-2xl"></i><h3 class="mt-3 font-bold" data-i18n="why2_title"></h3></div>
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10"><i class="fa-solid fa-car-side text-2xl"></i><h3 class="mt-3 font-bold" data-i18n="why3_title"></h3></div>
+          <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/10"><i class="fa-solid fa-comments text-2xl"></i><h3 class="mt-3 font-bold" data-i18n="why4_title"></h3></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="py-20 lg:py-28 bg-gray-50">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6" data-reveal>
+        <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 to-teal-900 text-white p-10 lg:p-14 text-center shadow-card">
+          <div class="absolute -top-16 -right-16 w-64 h-64 bg-teal-500/20 rounded-full blur-3xl"></div>
+          <div class="absolute -bottom-20 -left-10 w-64 h-64 bg-brand-red/15 rounded-full blur-3xl"></div>
+          <div class="relative">
+            <span class="text-teal-300 font-semibold text-sm uppercase tracking-widest" data-i18n="form_eyebrow"></span>
+            <h2 class="mt-3 text-3xl sm:text-4xl font-extrabold" data-i18n="form_title"></h2>
+            <p class="mt-4 text-slate-300 max-w-2xl mx-auto" data-i18n="ps_cta_text"></p>
+            <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+              <a href="index.html#contact" class="inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redDark text-white font-bold px-7 py-4 rounded-xl shadow-lg shadow-brand-red/30 transition active:scale-[.98]"><i class="fa-solid fa-paper-plane"></i><span data-i18n="ps_cta_btn"></span></a>
+              <a href="https://wa.me/905555555555" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold px-7 py-4 rounded-xl transition active:scale-[.98]"><i class="fa-brands fa-whatsapp text-green-400 text-lg"></i><span data-i18n="hero_cta_secondary"></span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <div class="leading-none mb-4"><span class="block text-xl font-extrabold text-white">Wellbeing</span><span class="block text-[10px] font-semibold tracking-[0.25em] uppercase text-teal-400">Abroad Travel</span></div>
+          <p class="text-sm text-slate-400 leading-relaxed" data-i18n="footer_about"></p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 hover:bg-teal-600 flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-full bg-white/10 hover:bg-teal-600 flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube" class="w-9 h-9 rounded-full bg-white/10 hover:bg-teal-600 flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://wa.me/905555555555" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 hover:bg-green-600 flex items-center justify-center transition"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4" data-i18n="footer_links_title"></h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html#journey" class="hover:text-teal-400 transition" data-i18n="nav_journey"></a></li>
+            <li><a href="index.html#results" class="hover:text-teal-400 transition" data-i18n="nav_results"></a></li>
+            <li><a href="index.html#contact" class="hover:text-teal-400 transition" data-i18n="nav_contact"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4" data-i18n="footer_treatments_title"></h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="weight-loss.html" class="hover:text-teal-400 transition" data-i18n="t1_title"></a></li>
+            <li><a href="plastic-surgery.html" class="hover:text-teal-400 transition" data-i18n="t2_title"></a></li>
+            <li><a href="dental.html" class="hover:text-teal-400 transition" data-i18n="t3_title"></a></li>
+            <li><a href="hair-transplant.html" class="hover:text-teal-400 transition" data-i18n="t4_title"></a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4" data-i18n="footer_contact_title"></h4>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-teal-400"></i><span data-i18n="footer_address"></span></li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-teal-400"></i><a href="tel:+905555555555" class="hover:text-teal-400">+90 555 555 55 55</a></li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-teal-400"></i><a href="mailto:info@wellbeingabroad.com" class="hover:text-teal-400">info@wellbeingabroad.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; <span id="year"></span> Wellbeing Abroad Travel. <span data-i18n="footer_rights"></span></p>
+        <div class="flex gap-5"><a href="#" class="hover:text-teal-400" data-i18n="footer_privacy"></a><a href="#" class="hover:text-teal-400" data-i18n="footer_terms"></a></div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/905555555555" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-50 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white text-2xl flex items-center justify-center shadow-xl shadow-green-500/40 transition hover:scale-105"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
